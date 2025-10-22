@@ -20,7 +20,7 @@
               <span class="ml-2">Per Hari</span>
             </label>
           </div>
-        </div>
+        </div>d
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-4">
